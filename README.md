@@ -29,3 +29,9 @@ Infrastructure, Security & Network Operations · Alert triage, routing, telemetr
 | **01** | [Alert #8816 – Phishing Email & Blocked Malicious URL](https://github.com/Jay1194/soc-analyst-portfolio/blob/main/01-phishing-blocked-url-alert-8816/README.md) | Splunk, TryDetectThis | Email-to-firewall correlation, URL enrichment & blast-radius scoping |
 | **02** | [Linux SSH Brute-Force & Post-Exploitation (Brutus)](https://github.com/Jay1194/soc-analyst-portfolio/blob/main/02-linux-ssh-compromise-brutus/README.MD) | PowerShell, `auth.log`, `wtmp` | Session correlation, rogue-user hunt, `linper.sh` triage & escalation |
 | **03** | [Sentinel Identity & EDR Triage](https://github.com/Jay1194/soc-analyst-portfolio/tree/main/03-sentinel-identity-edr-triage) | Microsoft Sentinel | Identity & EDR investigation *(in progress)* |
+
+## Networking Labs
+
+| Lab | Scope | Stack & Focus |
+| :--- | :--- | :--- |
+| **Multi-Site Enterprise Campus Network Lab** *(in progress)* | Sites A, B & E (Campus, HQ/DC, Edge) | Cisco Packet Tracer, VLANs, 802.1Q, LACP, HSRP, OSPF, NAT/PAT, ACLs |
